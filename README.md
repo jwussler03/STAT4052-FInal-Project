@@ -39,12 +39,11 @@ https://github.com/void040214-afk/nhanes-diabetes-2021-2023
 
 ## Reproducing the Analysis
 
-1. Download the NHANES diabetes dataset from the dataset source above.
-2. Save nhanes_diabetes_2021_2023.csv in the working directory.
-3. Install the required R packages.
-4. Open finalroject.R in RStudio.
-5. Set the working directory to the folder containing the dataset.
-6. Run the script from beginning to end.
+1. Install the required R packages.
+2. Open finalroject.R in RStudio.
+3. Run the script from beginning to end. (Make sure the dataset downloads in the working directory the code is running in)
+
+The dataset is automatically downloaded from its original GitHub repository when the script is executed. An internet connection is required.
 
 A random seed of 4052 was used to support reproducibility.
 
