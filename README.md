@@ -27,7 +27,7 @@ https://github.com/void040214-afk/nhanes-diabetes-2021-2023
 
 ## Repository Contents
 
-- finalroject.R: Complete R code for data preparation, exploratory data analysis, model fitting, parameter tuning, evaluation, and figure generation.
+- finalproject.R: Complete R code for data preparation, exploratory data analysis, model fitting, parameter tuning, evaluation, and figure generation.
 - README.md: Project description and reproducibility instructions.
 
 ## Required R Packages
@@ -40,7 +40,7 @@ https://github.com/void040214-afk/nhanes-diabetes-2021-2023
 ## Reproducing the Analysis
 
 1. Install the required R packages.
-2. Open finalroject.R in RStudio.
+2. Open finalproject.R in RStudio.
 3. Run the script from beginning to end. (Make sure the dataset downloads in the working directory the code is running in)
 
 The dataset is automatically downloaded from its original GitHub repository when the script is executed. An internet connection is required.
